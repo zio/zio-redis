@@ -11,7 +11,7 @@ object Dependencies {
     val Sttp              = "4.1.3"
     val Testcontainers    = "1.21.4"
     val TlsChannel        = "1.0.0"
-    val ZioConfig         = "4.1.2"
+    val ZioConfig         = "4.1.3"
     val ZioJson           = "1.1.2"
     val ZioSchema         = "1.9.1"
     val ZioTestContainers = "0.6.0"
