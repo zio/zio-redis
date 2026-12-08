@@ -1,4 +1,4 @@
-val ZioSbtVersion = "0.8.13"
+val ZioSbtVersion = "0.8.14"
 
 addSbtPlugin("com.thoughtworks.sbt-api-mappings" % "sbt-api-mappings"  % "3.1.1")
 addSbtPlugin("dev.zio"                           % "zio-sbt-website"   % ZioSbtVersion)
