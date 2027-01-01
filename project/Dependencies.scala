@@ -4,7 +4,7 @@ object Dependencies {
 
   object Versions {
     val Zio               = "2.2.0"
-    val CatsEffect        = "3.7.1"
+    val CatsEffect        = "3.7.2"
     val EmbeddedRedis     = "0.6"
     val Redis4Cats        = "2.0.6"
     val Slf4jSimple       = "2.0.20"
